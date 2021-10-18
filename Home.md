@@ -9,4 +9,4 @@ Refer links below for the detailed documentation with examples demonstrating the
 
 ## Helper Methods
 There are bunch of Helper Methods (APIs) available to control the plugin functionality programatically.<br>
-Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-rna-viewer/wiki) for details and examples
+Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-rna-viewer/wiki/3.-Helper-Methods) for details and examples
