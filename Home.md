@@ -1,0 +1,12 @@
+# PDB RNA Viewer
+
+**PDB RNA Viewer is available as a JS plugin and as a Web-compenent (custom HTML Element)**
+
+## Setup
+Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
+* [PDB RNA Viewer as JS plugin](https://github.com/PDBeurope/pdb-rna-viewer/wiki)
+* [PDB RNA Viewer as Web component](https://github.com/PDBeurope/pdb-rna-viewer/wiki)
+
+## Helper Methods
+There are bunch of Helper Methods (APIs) available to control the plugin functionality programatically.<br>
+Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-rna-viewer/wiki) for details and examples
