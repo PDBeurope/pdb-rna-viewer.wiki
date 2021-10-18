@@ -4,7 +4,7 @@
 
 ## Setup
 Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
-* [PDB RNA Viewer as JS plugin](https://github.com/PDBeurope/pdb-rna-viewer/wiki)
+* [PDB RNA Viewer as JS plugin](https://github.com/PDBeurope/pdb-rna-viewer/wiki/1.-PDB-rna-Viewer-as-JS-plugin)
 * [PDB RNA Viewer as Web component](https://github.com/PDBeurope/pdb-rna-viewer/wiki)
 
 ## Helper Methods
