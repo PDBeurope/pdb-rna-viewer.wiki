@@ -10,3 +10,9 @@ Refer links below for the detailed documentation with examples demonstrating the
 ## Helper Methods
 There are bunch of Helper Methods (APIs) available to control the plugin functionality programatically.<br>
 Refer [Helper Methods documentation](https://github.com/PDBeurope/pdb-rna-viewer/wiki/3.-Helper-Methods) for details and examples
+
+## Working Example
+* [PDB RNA Viewer plugin demo - Basic](https://embed.plnkr.co/plunk/TIjSUItMvm0h8vT3)
+* [PDB RNA Viewer plugin demo - Helper functions](https://embed.plnkr.co/plunk/nI2NcwGgUwENjJEs)
+* [PDB RNA Viewer web component demo - Basic](https://embed.plnkr.co/plunk/hTOXLSeJvPXgfcV0)
+* [PDB RNA Viewer web component demo - Helper functions](https://embed.plnkr.co/plunk/hdu9zQtMqOQGn2kg)
